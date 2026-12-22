@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "shell": 1,
+  "commit": "5ff23c96de7a62955ea07caec90aa24fc43050e6",
+  "notes": "Versión 1.1: primera versión pública",
+  "files": {
+    "css/estilo.css": {
+      "size": 6814,
+      "sha256": "6bda7a32d32ee15b2a4969ab2f392ef3638993090f249003311d39ab8198ed09"
+    },
+    "index.html": {
+      "size": 2505,
+      "sha256": "4982bfd7415b06eca3bb9ee88e2816742521777de68aacfb2d3dfaff4d11a504"
+    },
+    "js/dibujo.js": {
+      "size": 32304,
+      "sha256": "de659cf7b5bb2366c01ab0796592b353ca319f6053179a6b5c9c3159313fea30"
+    },
+    "js/juego.js": {
+      "size": 18817,
+      "sha256": "14c07c5e441474a46543fe973a8e81eff9607829ff755fcaf0d8fc35ea6ec6d4"
+    },
+    "js/personajes.js": {
+      "size": 10340,
+      "sha256": "11013f48944b00447accc5e2fb01be4ee4fd42b96c24ca0656d119e794b3c497"
+    },
+    "js/sonido.js": {
+      "size": 7867,
+      "sha256": "6dfdfaeb966bb3008b425818bcea2bce1373bfcff84269d77f8d39176858035f"
+    },
+    "js/ui.js": {
+      "size": 10994,
+      "sha256": "ac71f08dda426d52d2d1353bb30c90858a3e6d9a4bdcd634b11ff8fd36c1cd4c"
+    },
+    "js/version.js": {
+      "size": 153,
+      "sha256": "2307312f7463fa2e9a72f2007b945132cee93262aa681f5d014d61e3e97faf79"
+    }
+  }
+}
